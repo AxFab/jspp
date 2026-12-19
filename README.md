@@ -1,4 +1,4 @@
-# @axfab/jspp
+# @axfab/jspp - JSON Pretty Print
 
 `JSON.stringify` with the readability of Node's `util.inspect` — but the
 output is always **valid JSON**.
